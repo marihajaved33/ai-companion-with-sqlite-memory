@@ -1,19 +1,19 @@
-# 🤖 Friend AI Companion
+#  Friend AI Companion
 
 A Streamlit-based AI companion that uses Google's Gemini API to have empathetic conversations and maintain persistent long-term memories about the user.
 
 ## Features
 
-- 💬 Conversational AI companion with an empathetic, friendly tone
-- 🧠 Persistent long-term memory stored in SQLite
-- ➕ Automatically adds new durable user facts
-- ✏️ Updates existing memories when the user corrects or changes information
-- 🗑️ Deletes memories when the user asks the AI to forget them
-- 🚫 Avoids saving duplicate or temporary information
-- 😊 Detects the user's emotional state
-- 📋 Displays saved memories in the Streamlit sidebar
-- 🗑️ Allows manual deletion of saved memories
-- 🔒 Uses structured Pydantic responses for reliable memory actions
+-  Conversational AI companion with an empathetic, friendly tone
+-  Persistent long-term memory stored in SQLite
+-  Automatically adds new durable user facts
+-  Updates existing memories when the user corrects or changes information
+-  Deletes memories when the user asks the AI to forget them
+-  Avoids saving duplicate or temporary information
+-  Detects the user's emotional state
+-  Displays saved memories in the Streamlit sidebar
+-  Allows manual deletion of saved memories
+-  Uses structured Pydantic responses for reliable memory actions
 
 ## Tech Stack
 
@@ -46,11 +46,9 @@ Make sure you have:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-cd YOUR-REPOSITORY
+git clone https://github.com/marihajaved33/ai-companion-with-sqlite-memory.git
+cd ai-companion-with-sqlite-memory
 ```
-
-Replace the repository URL with your actual GitHub repository URL.
 
 ### 2. Create a virtual environment (recommended)
 
@@ -96,7 +94,6 @@ set GEMINI_API_KEY=YOUR_GEMINI_API_KEY
 export GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
 ```
 
-Do **not** put your real API key directly inside `app.py` or commit it to GitHub.
 
 ## Run the Application
 
@@ -158,62 +155,6 @@ The `memories` table contains:
 
 The database does not need to be created manually.
 
-## GitHub Setup
-
-Before pushing the project to GitHub, add a `.gitignore` file so your local database, virtual environment, and secrets are not uploaded.
-
-Example:
-
-```gitignore
-# Python
-__pycache__/
-*.py[cod]
-
-# Virtual environment
-venv/
-.venv/
-
-# SQLite database
-*.db
-*.sqlite
-*.sqlite3
-
-# Environment/secrets
-.env
-
-# Streamlit
-.streamlit/secrets.toml
-```
-
-Then commit your project:
-
-```bash
-git init
-git add app.py requirements.txt README.md .gitignore
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-## Important Security Note
-
-Never upload your Gemini API key to GitHub.
-
-If you accidentally expose an API key publicly, revoke it and generate a new one.
-
-## Future Improvements
-
-Possible improvements include:
-
-- Streaming Gemini responses
-- Authentication and separate memory stores for different users
-- Memory search instead of loading all memories
-- Memory categories and tagging
-- Export/import of memories
-- Deployment to Streamlit Community Cloud
-- More advanced conversation history management
-- Better privacy controls for stored memories
 
 ## License
 
